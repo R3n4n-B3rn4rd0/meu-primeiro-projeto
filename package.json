@@ -1,0 +1,27 @@
+{
+  "name": "meu-primeiro-projeto",
+  "version": "1.0.0",
+  "description": "Meu primeiro projeto Full-Stack - Jornada de aprendizado em programação",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node exercicios/*.js"
+  },
+  "keywords": [
+    "javascript",
+    "learning",
+    "full-stack",
+    "iniciante"
+  ],
+  "author": "R3n4n-B3rn4rd0",
+  "license": "MIT",
+  "type": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/R3n4n-B3rn4rd0/meu-primeiro-projeto.git"
+  },
+  "bugs": {
+    "url": "https://github.com/R3n4n-B3rn4rd0/meu-primeiro-projeto/issues"
+  },
+  "homepage": "https://github.com/R3n4n-B3rn4rd0/meu-primeiro-projeto#readme"
+}
